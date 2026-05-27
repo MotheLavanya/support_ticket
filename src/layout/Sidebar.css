@@ -1,0 +1,38 @@
+.sidebar {
+  width: 240px;
+  min-width: 200px;
+  background: var(--color-surface-light);
+  padding: 1.5rem 0;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow-y: auto;
+  position: sticky;
+  top: 0;
+}
+
+.sidebar__nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.sidebar__link {
+  display: block;
+  padding: 0.75rem 1.5rem;
+  color: var(--color-muted);
+  text-decoration: none;
+  font-weight: 500;
+  transition: background var(--transition), color var(--transition);
+}
+
+.sidebar__link:hover {
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.sidebar__link--active {
+  background: var(--gradient-primary);
+  color: #fff;
+  font-weight: 600;
+}

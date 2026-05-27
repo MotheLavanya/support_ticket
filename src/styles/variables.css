@@ -1,0 +1,31 @@
+:root {
+  /* Primary teal‑blue gradient */
+  --color-primary: hsl(210, 70%, 55%);
+  --color-primary-dark: hsl(210, 70%, 45%);
+  --color-accent: hsl(260, 70%, 55%);
+  --color-accent-dark: hsl(260, 70%, 45%);
+  --gradient-primary: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+
+  /* Dark‑mode base */
+  --color-bg: hsl(220, 15%, 12%);
+  --color-surface: hsla(210, 10%, 20%, 0.85);
+  --color-surface-light: hsla(210, 10%, 25%, 0.85);
+  --color-text: hsl(0, 0%, 95%);
+  --color-muted: hsl(0, 0%, 60%);
+
+  /* UI accents */
+  --color-success: hsl(120, 50%, 45%);
+  --color-warning: hsl(40, 70%, 45%);
+  --color-danger: hsl(0, 70%, 45%);
+
+  /* Sizing & animation */
+  --radius: 0.75rem;
+  --transition: 0.3s ease;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  background: var(--gradient-primary);
+  color: var(--color-text);
+}
