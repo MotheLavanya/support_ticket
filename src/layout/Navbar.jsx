@@ -1,20 +1,46 @@
-import React from 'react';
+import React, { useContext, useState } from 'react';
 import './Navbar.css';
+import AuthContext from '../context/AuthContext';
+import NotificationCenter from '../components/NotificationCenter';
+import ThemeContext from '../context/ThemeContext';
 
-const Navbar = ({ user }) => {
+const Navbar = () => {
+  const { user, logout, login } = useContext(AuthContext);
+  const { toggleTheme, theme } = useContext(ThemeContext);
+  const [showNotifications, setShowNotifications] = useState(false);
+
   const handleLogout = () => {
-    // Placeholder logout logic
-    console.log('Logout');
+    logout();
+  };
+
+  const toggleNotifications = () => {
+    setShowNotifications(prev => !prev);
+  };
+
+  const handleRoleChange = (e) => {
+    const selectedRole = e.target.value;
+    login(selectedRole);
   };
 
   return (
-    <header className="navbar">
+    <header className={`navbar ${theme === 'dark' ? 'navbar--dark' : ''}`}> 
       <div className="navbar__logo">SupportDesk Pro</div>
+      <button className="navbar__theme-toggle" onClick={toggleTheme}>
+        {theme === 'dark' ? '🌙' : '☀️'}
+      </button>
+      <select className="navbar__role-select" value={user?.role || 'customer'} onChange={handleRoleChange}>
+        <option value="superadmin">Super Admin</option>
+        <option value="admin">Admin</option>
+        <option value="agent">Agent</option>
+        <option value="customer">Customer</option>
+      </select>
       <div className="navbar__spacer" />
-      <div className="navbar__user">
-        <span className="navbar__name">{user.name}</span>
+      <div className="navbar__actions">
+        <button className="navbar__icon" onClick={toggleNotifications}>🔔</button>
+        <span className="navbar__name">{user?.name}</span>
         <button className="navbar__btn" onClick={handleLogout}>Logout</button>
       </div>
+      {showNotifications && <NotificationCenter onClose={toggleNotifications} />}
     </header>
   );
 };

@@ -9,24 +9,29 @@ const navItems = {
     { to: '/my-tickets', label: 'All Tickets' },
     { to: '/admin/users', label: 'User Management' },
     { to: '/admin/reports', label: 'Reports' },
+    { to: '/profile', label: 'Profile' },
   ],
   admin: [
     { to: '/', label: 'Dashboard' },
     { to: '/my-tickets', label: 'All Tickets' },
     { to: '/admin/users', label: 'User Management' },
     { to: '/admin/reports', label: 'Reports' },
+    { to: '/profile', label: 'Profile' },
   ],
   agent: [
     { to: '/', label: 'Dashboard' },
     { to: '/my-tickets', label: 'My Tickets' },
     { to: '/raise-ticket', label: 'Raise Ticket' },
+    { to: '/profile', label: 'Profile' },
   ],
   customer: [
     { to: '/', label: 'Dashboard' },
     { to: '/my-tickets', label: 'My Tickets' },
     { to: '/raise-ticket', label: 'Raise Ticket' },
+    { to: '/profile', label: 'Profile' },
   ],
 };
+
 
 const Sidebar = ({ role }) => {
   const items = navItems[role] || [];

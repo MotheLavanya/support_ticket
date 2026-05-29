@@ -1,31 +1,33 @@
 :root {
-  /* Primary teal‑blue gradient */
-  --color-primary: hsl(210, 70%, 55%);
-  --color-primary-dark: hsl(210, 70%, 45%);
-  --color-accent: hsl(260, 70%, 55%);
-  --color-accent-dark: hsl(260, 70%, 45%);
-  --gradient-primary: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+  /* New premium Rose-Violet & Emerald palette */
+  --color-primary: hsl(330, 85%, 60%);        /* Vibrant Rose Gold / Pink */
+  --color-primary-dark: hsl(330, 85%, 45%);
+  --color-accent: hsl(165, 80%, 45%);         /* Neon Mint / Emerald */
+  --color-accent-dark: hsl(165, 80%, 35%);
+  --gradient-primary: linear-gradient(135deg, var(--color-primary), hsl(260, 80%, 60%));
 
-  /* Dark‑mode base */
-  --color-bg: hsl(220, 15%, 12%);
-  --color-surface: hsla(210, 10%, 20%, 0.85);
-  --color-surface-light: hsla(210, 10%, 25%, 0.85);
-  --color-text: hsl(0, 0%, 95%);
-  --color-muted: hsl(0, 0%, 60%);
+  /* Deep Obsidian Glass Base */
+  --color-bg: hsl(230, 35%, 7%);
+  --color-surface: rgba(18, 18, 32, 0.75);
+  --color-surface-light: rgba(28, 28, 48, 0.8);
+  --color-text: hsl(0, 0%, 96%);
+  --color-muted: hsl(230, 15%, 70%);
 
-  /* UI accents */
-  --color-success: hsl(120, 50%, 45%);
-  --color-warning: hsl(40, 70%, 45%);
-  --color-danger: hsl(0, 70%, 45%);
+  /* UI indicators */
+  --color-success: hsl(145, 65%, 45%);
+  --color-warning: hsl(38, 90%, 50%);
+  --color-danger: hsl(355, 85%, 55%);
 
-  /* Sizing & animation */
-  --radius: 0.75rem;
-  --transition: 0.3s ease;
+  /* Borders, Sizing & Transitions */
+  --radius: 1rem;
+  --transition: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 body {
   margin: 0;
   font-family: "Inter", system-ui, sans-serif;
-  background: var(--gradient-primary);
+  background: linear-gradient(135deg, hsl(235, 45%, 8%) 0%, hsl(260, 50%, 6%) 50%, hsl(290, 45%, 7%) 100%);
   color: var(--color-text);
+  min-height: 100vh;
 }
+
