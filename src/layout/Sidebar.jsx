@@ -33,10 +33,11 @@ const navItems = {
 };
 
 
-const Sidebar = ({ role }) => {
+const Sidebar = ({ role, isOpen, toggleSidebar }) => {
   const items = navItems[role] || [];
   return (
-    <aside className="sidebar">
+    <aside className={`sidebar ${isOpen ? 'sidebar--open' : ''}`}>
+      <button className="sidebar__close" onClick={toggleSidebar}>✕</button>
       <nav className="sidebar__nav">
         {items.map((item) => (
           <NavLink

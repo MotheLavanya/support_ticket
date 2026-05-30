@@ -38,6 +38,14 @@ a {
   height: calc(100vh - 56px); /* subtract approximate navbar height */
 }
 
+/* Mobile layout */
+@media (max-width: 768px) {
+  .main-content {
+    flex-direction: column;
+    height: auto;
+  }
+}
+
 .page-wrapper {
   flex: 1;
   overflow-y: auto;

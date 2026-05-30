@@ -1,5 +1,5 @@
 :root {
-  /* New premium Rose-Violet & Emerald palette */
+  /* Premium Rose‑Violet & Emerald palette */
   --color-primary: hsl(330, 85%, 60%);        /* Vibrant Rose Gold / Pink */
   --color-primary-dark: hsl(330, 85%, 45%);
   --color-accent: hsl(165, 80%, 45%);         /* Neon Mint / Emerald */
@@ -23,6 +23,17 @@
   --transition: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
+/* Dark mode overrides */
+[data-theme="dark"] {
+  --color-bg: hsl(230, 35%, 12%);
+  --color-surface: rgba(30, 30, 45, 0.85);
+  --color-surface-light: rgba(40, 40, 60, 0.9);
+  --color-text: hsl(0, 0%, 96%);
+  --color-muted: hsl(230, 10%, 60%);
+  --gradient-primary: linear-gradient(135deg, hsl(330, 85%, 55%), hsl(260, 70%, 55%));
+}
+
+/* Global body styles */
 body {
   margin: 0;
   font-family: "Inter", system-ui, sans-serif;
@@ -30,4 +41,3 @@ body {
   color: var(--color-text);
   min-height: 100vh;
 }
-

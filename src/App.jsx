@@ -1,4 +1,4 @@
-import React, { useContext } from 'react';
+import React, { useContext, useState } from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import Navbar from './layout/Navbar.jsx';
 import Sidebar from './layout/Sidebar.jsx';
@@ -13,14 +13,17 @@ import ProtectedRoute from './components/ProtectedRoute.jsx';
 import AuthContext from './context/AuthContext.jsx';
 
 const App = () => {
+  const [showSidebar, setShowSidebar] = useState(false);
+  const toggleSidebar = () => setShowSidebar(prev => !prev);
   const { user } = useContext(AuthContext);
   const role = user?.role || 'customer';
   return (
     <Router>
       <div className="app-container">
-        <Navbar />
+        {showSidebar && <div className="sidebar-overlay" onClick={toggleSidebar} />}
+        <Navbar toggleSidebar={toggleSidebar} isSidebarOpen={showSidebar} />
         <div className="main-content">
-          <Sidebar role={role} />
+          <Sidebar role={role} isOpen={showSidebar} toggleSidebar={toggleSidebar} />
           <div className="page-wrapper">
             <Routes>
               <Route path="/" element={<ProtectedRoute component={DashboardHome} />} />
