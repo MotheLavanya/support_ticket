@@ -16,9 +16,7 @@
   font-weight: 800;
   margin: 0;
   letter-spacing: -0.5px;
-  background: linear-gradient(135deg, #fff 0%, #a5b4fc 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: var(--color-primary);
 }
 
 .profile-subtitle {
@@ -69,14 +67,14 @@
   justify-content: center;
   font-size: 2rem;
   font-weight: 800;
-  color: #fff;
+  color: var(--color-text);
   box-shadow: 0 8px 24px rgba(90, 103, 216, 0.4);
 }
 
 .info-card h2 {
   font-size: 1.5rem;
   font-weight: 700;
-  color: #fff;
+  color: var(--color-text);
   margin: 0;
 }
 
@@ -112,7 +110,7 @@
 
 .detail-value {
   font-weight: 600;
-  color: #fff;
+  color: var(--color-text);
 }
 
 .detail-value.active {
@@ -133,7 +131,7 @@
 
 .preference-group h3 {
   font-size: 0.95rem;
-  color: #fff;
+  color: var(--color-text);
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
   padding-bottom: 0.5rem;
   margin-bottom: 1rem;
@@ -157,7 +155,7 @@
 .preference-label {
   font-size: 0.9rem;
   font-weight: 600;
-  color: #fff;
+  color: var(--color-text);
 }
 
 .preference-desc {
@@ -168,7 +166,7 @@
 .pref-toggle-btn {
   background: rgba(255, 255, 255, 0.08);
   border: 1px solid rgba(255, 255, 255, 0.15);
-  color: #fff;
+  color: var(--color-text);
   padding: 0.5rem 1rem;
   border-radius: var(--radius);
   font-size: 0.85rem;
@@ -190,7 +188,7 @@
 
 .save-preferences-btn {
   background: var(--gradient-primary);
-  color: #fff;
+  color: var(--color-text);
   border: none;
   padding: 0.75rem 1.5rem;
   border-radius: var(--radius);

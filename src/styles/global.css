@@ -3,6 +3,8 @@
 
 * {
   box-sizing: border-box;
+  background: var(--color-bg);
+  color: var(--color-text);
   margin: 0;
   padding: 0;
 }
@@ -53,3 +55,8 @@ a {
   background: transparent;
 }
 
+
+/* Heading color matching primary theme */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--color-primary);
+}

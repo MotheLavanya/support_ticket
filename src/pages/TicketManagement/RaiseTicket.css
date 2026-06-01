@@ -17,9 +17,7 @@
   margin: 0;
   font-family: "Inter", sans-serif;
   letter-spacing: -0.5px;
-  background: linear-gradient(135deg, #fff 0%, #a5b4fc 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: var(--color-primary);
 }
 
 .raise-ticket__subtitle {

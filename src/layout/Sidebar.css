@@ -33,7 +33,7 @@
 
 .sidebar__link--active {
   background: var(--gradient-primary);
-  color: #fff;
+  color: var(--color-text);
   font-weight: 600;
 }
 

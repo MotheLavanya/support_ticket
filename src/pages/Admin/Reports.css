@@ -6,6 +6,19 @@
   gap: 2rem;
 }
 
+.admin-header {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 1rem;
+}
+
+.admin-title {
+  font-size: 2.25rem;
+  font-weight: 800;
+  margin: 0;
+  letter-spacing: -0.5px;
+  color: var(--color-primary);
+}
+
 .reports-layout {
   display: flex;
   flex-direction: column;
@@ -79,7 +92,7 @@
 .chart-card h2,
 .log-card h2 {
   font-size: 1.25rem;
-  color: #fff;
+  color: #000;
   margin-bottom: 0.25rem;
   font-weight: 700;
 }
@@ -177,7 +190,7 @@
 .audit-info h4 {
   font-size: 0.9rem;
   margin: 0;
-  color: #fff;
+  color: #000;
   font-weight: 600;
 }
 

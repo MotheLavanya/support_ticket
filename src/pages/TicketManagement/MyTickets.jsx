@@ -2,12 +2,15 @@ import React, { useEffect, useState, useContext } from 'react';
 import './MyTickets.css';
 import { getTickets } from '../../services/api';
 import AuthContext from '../../context/AuthContext.jsx';
+import { useNavigate } from 'react-router-dom';
 
 const MyTickets = () => {
+  const navigate = useNavigate();
   const { user } = useContext(AuthContext);
   const role = user?.role || 'customer';
   const [tickets, setTickets] = useState([]);
-  const [loading, setLoading] = useState(true);
+  const [loading, setLoading] = useState(false);
+  const [selectedTicket, setSelectedTicket] = useState(null);
   const [search, setSearch] = useState('');
   const [statusFilter, setStatusFilter] = useState('all');
 
@@ -94,7 +97,7 @@ const MyTickets = () => {
       ) : (
         <div className="tickets-grid-view">
           {filteredTickets.map(ticket => (
-            <div key={ticket.id} className="ticket-list-item">
+            <div key={ticket.id} className="ticket-list-item" onClick={() => navigate(`/ticket/${ticket.id}`)}>
               <div className="ticket-list-item__left">
                 <span className="ticket-id-tag">#{ticket.id}</span>
                 <span className={`priority-badge priority--${ticket.priority.toLowerCase()}`}>
@@ -116,9 +119,10 @@ const MyTickets = () => {
           ))}
         </div>
       )}
+
     </section>
   );
-};
-
+}
 export default MyTickets;
+
 

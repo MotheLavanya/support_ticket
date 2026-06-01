@@ -1,17 +1,17 @@
 :root {
-  /* Premium Rose‑Violet & Emerald palette */
-  --color-primary: hsl(330, 85%, 60%);        /* Vibrant Rose Gold / Pink */
-  --color-primary-dark: hsl(330, 85%, 45%);
+  /* Premium Blue & Emerald palette */
+  --color-primary: hsl(210, 85%, 60%); /* Blue primary */
+  --color-primary-dark: hsl(210, 85%, 45%);
   --color-accent: hsl(165, 80%, 45%);         /* Neon Mint / Emerald */
   --color-accent-dark: hsl(165, 80%, 35%);
   --gradient-primary: linear-gradient(135deg, var(--color-primary), hsl(260, 80%, 60%));
 
   /* Deep Obsidian Glass Base */
-  --color-bg: hsl(230, 35%, 7%);
-  --color-surface: rgba(18, 18, 32, 0.75);
-  --color-surface-light: rgba(28, 28, 48, 0.8);
-  --color-text: hsl(0, 0%, 96%);
-  --color-muted: hsl(230, 15%, 70%);
+  --color-bg: hsl(0, 0%, 98%); /* light background */
+  --color-surface: rgba(250, 250, 250, 0.9);
+  --color-surface-light: rgba(240, 240, 240, 0.9);
+  --color-text: hsl(0, 0%, 10%); /* dark text */
+  --color-muted: hsl(0, 0%, 30%);
 
   /* UI indicators */
   --color-success: hsl(145, 65%, 45%);
@@ -23,15 +23,7 @@
   --transition: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-/* Dark mode overrides */
-[data-theme="dark"] {
-  --color-bg: hsl(230, 35%, 12%);
-  --color-surface: rgba(30, 30, 45, 0.85);
-  --color-surface-light: rgba(40, 40, 60, 0.9);
-  --color-text: hsl(0, 0%, 96%);
-  --color-muted: hsl(230, 10%, 60%);
-  --gradient-primary: linear-gradient(135deg, hsl(330, 85%, 55%), hsl(260, 70%, 55%));
-}
+/* Dark mode overrides removed - only light theme in use */
 
 /* Global body styles */
 body {

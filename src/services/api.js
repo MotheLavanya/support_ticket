@@ -11,6 +11,12 @@ export const getTickets = async () => {
   return mockTickets;
 };
 
+export const getTicketById = async (id) => {
+  await new Promise((res) => setTimeout(res, 100));
+  const tickets = await getTickets();
+  return tickets.find(t => t.id === Number(id));
+};
+
 export const createTicket = async (ticket) => {
   await new Promise((res) => setTimeout(res, 100));
   mockTickets.push({ id: Date.now(), ...ticket });

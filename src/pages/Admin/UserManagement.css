@@ -16,9 +16,7 @@
   font-weight: 800;
   margin: 0;
   letter-spacing: -0.5px;
-  background: linear-gradient(135deg, #fff 0%, #a5b4fc 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: var(--color-primary);
 }
 
 .admin-subtitle {
@@ -91,7 +89,7 @@
   flex: 1;
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(255, 255, 255, 0.1);
-  color: #fff;
+  color: var(--color-text);
   padding: 0.6rem 1rem;
   border-radius: var(--radius);
   font-family: inherit;
@@ -107,7 +105,7 @@
 .control-filter {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(255, 255, 255, 0.1);
-  color: #fff;
+  color: var(--color-text);
   padding: 0.6rem 1rem;
   border-radius: var(--radius);
   outline: none;
@@ -116,7 +114,7 @@
 
 .control-filter option {
   background: var(--color-bg);
-  color: #fff;
+  color: var(--color-text);
 }
 
 /* Users table */
@@ -147,7 +145,7 @@
 
 .user-name-cell {
   font-weight: 600;
-  color: #fff;
+  color: var(--color-text);
 }
 
 .user-role-tag {
@@ -238,7 +236,7 @@
 .role-edit-select {
   background: rgba(255, 255, 255, 0.1);
   border: 1px solid rgba(255, 255, 255, 0.2);
-  color: #fff;
+  color: var(--color-text);
   padding: 0.25rem 0.5rem;
   border-radius: 4px;
   outline: none;
@@ -289,7 +287,7 @@
 .form-group select {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(255, 255, 255, 0.1);
-  color: #fff;
+  color: var(--color-text);
   padding: 0.6rem 0.8rem;
   border-radius: var(--radius);
   outline: none;
@@ -332,5 +330,143 @@
   text-align: center;
   color: var(--color-muted);
   padding: 3rem;
+}
+
+/* Mobile responsive enhancements for User Management */
+@media (max-width: 768px) {
+  .admin-page.user-management {
+    padding: 1rem;
+    gap: 1.25rem;
+  }
+
+  .admin-title {
+    font-size: 1.75rem;
+  }
+
+  .admin-subtitle {
+    font-size: 0.85rem;
+  }
+
+  /* 2x2 grid for stats boxes on mobile */
+  .users-stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+
+  .stat-box {
+    padding: 1rem;
+  }
+
+  .stat-box__num {
+    font-size: 1.75rem;
+  }
+
+  .user-management__main {
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  /* Search & Filter stack vertically on small screens */
+  .list-controls {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .control-search,
+  .control-filter {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  /* Table responsiveness */
+  .users-table th, 
+  .users-table td {
+    padding: 0.75rem 0.5rem;
+    font-size: 0.85rem;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+
+  .action-btn {
+    width: 100%;
+    text-align: center;
+    padding: 0.35rem 0.5rem;
+  }
+
+  .add-user-card {
+    padding: 1.25rem;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  /* For very tiny screens, make the table look like cards */
+  .users-table, 
+  .users-table thead, 
+  .users-table tbody, 
+  .users-table th, 
+  .users-table td, 
+  .users-table tr {
+    display: block;
+    width: 100%;
+  }
+
+  .users-table thead {
+    display: none; /* Hide header rows */
+  }
+
+  .users-table tr {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: var(--radius);
+    padding: 1rem;
+    margin-bottom: 1rem;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    position: relative;
+  }
+
+  .users-table td {
+    border: none;
+    padding: 0.25rem 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: right;
+  }
+
+  .users-table td::before {
+    content: attr(data-label);
+    font-weight: 700;
+    color: var(--color-muted);
+    text-align: left;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+  }
+
+  .users-table td:last-child {
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding-top: 0.75rem;
+    margin-top: 0.5rem;
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+  }
+
+  .action-buttons {
+    flex-direction: row;
+    width: 100%;
+    gap: 0.5rem;
+  }
+
+  .action-btn {
+    flex: 1;
+    justify-content: center;
+  }
 }
 

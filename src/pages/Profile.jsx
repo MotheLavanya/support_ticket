@@ -3,6 +3,7 @@ import './Profile.css';
 import AuthContext from '../context/AuthContext.jsx';
 import ThemeContext from '../context/ThemeContext.jsx';
 
+
 const Profile = () => {
   const { user } = useContext(AuthContext);
   const { theme, toggleTheme } = useContext(ThemeContext);

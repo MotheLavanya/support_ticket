@@ -135,9 +135,9 @@ const UserManagement = () => {
                 <tbody>
                   {filteredUsers.map((u) => (
                     <tr key={u.id}>
-                      <td>#{u.id}</td>
-                      <td className="user-name-cell">{u.name}</td>
-                      <td>
+                      <td data-label="User ID">#{u.id}</td>
+                      <td data-label="Full Name" className="user-name-cell">{u.name}</td>
+                      <td data-label="Access Level">
                         {editingUserId === u.id ? (
                           <select
                             className="role-edit-select"
@@ -155,7 +155,7 @@ const UserManagement = () => {
                           </span>
                         )}
                       </td>
-                      <td>
+                      <td data-label="Actions">
                         <div className="action-buttons">
                           {editingUserId === u.id ? (
                             <>

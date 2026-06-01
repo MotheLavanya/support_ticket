@@ -22,9 +22,7 @@
   margin: 0;
   font-family: "Inter", sans-serif;
   letter-spacing: -0.5px;
-  background: linear-gradient(135deg, #fff 0%, #a5b4fc 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: var(--color-primary);
 }
 
 .user-welcome {
@@ -36,7 +34,7 @@
 }
 
 .user-welcome__name {
-  color: #fff;
+  color: var(--color-text);
   font-weight: 600;
 }
 
@@ -46,7 +44,7 @@
   border-radius: 9999px;
   font-size: 0.75rem;
   font-weight: 700;
-  color: #fff;
+  color: var(--color-text);
   letter-spacing: 0.5px;
   box-shadow: 0 4px 10px rgba(90, 103, 216, 0.3);
 }
@@ -137,7 +135,7 @@
   display: inline-flex;
   align-items: center;
   background: var(--gradient-primary);
-  color: #fff;
+  color: var(--color-text);
   padding: 0.75rem 1.5rem;
   border-radius: var(--radius);
   font-weight: 700;
@@ -174,7 +172,7 @@
 .ticket-feed__title {
   font-size: 1.25rem;
   margin: 0;
-  color: #a5b4fc;
+  color: var(--color-primary);
   font-weight: 700;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
   padding-bottom: 0.75rem;
@@ -244,7 +242,7 @@
 .ticket-card__title {
   font-size: 0.95rem;
   font-weight: 600;
-  color: #fff;
+  color: #000;
   margin: 0;
 }
 
